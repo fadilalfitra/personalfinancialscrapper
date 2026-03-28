@@ -1,0 +1,9 @@
+#data manipulation
+pandas
+numpy
+
+#pdf extraction
+pdfplumber
+
+#google sheets & WhatsApp Integration
+

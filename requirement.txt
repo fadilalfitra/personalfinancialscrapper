@@ -7,3 +7,6 @@ pdfplumber
 
 #google sheets & WhatsApp Integration
 
+#GUI
+tkinter
+
